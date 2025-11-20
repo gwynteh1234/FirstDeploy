@@ -1,0 +1,17 @@
+/* index.css - small utility styles */
+body {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.container-hero {
+  padding: 4rem 1rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.navbar-brand img {
+  height: 36px;
+  margin-right: 8px;
+}
